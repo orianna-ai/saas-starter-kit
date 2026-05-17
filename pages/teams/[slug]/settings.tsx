@@ -28,6 +28,17 @@ const Settings = ({ teamFeatures }: { teamFeatures: TeamFeature }) => {
     <>
       <TeamTab activeTab="settings" team={team} teamFeatures={teamFeatures} />
       <div className="space-y-6">
+        <section
+          data-testid="softlight-boxyhq-team-settings-review-panel"
+          className="rounded border border-gray-200 bg-white p-6 shadow-sm"
+        >
+          <h2 className="text-lg font-semibold">
+            BoxyHQ team settings review panel
+          </h2>
+          <p className="mt-2 text-sm text-gray-600">
+            Softlight should capture this authenticated team settings surface.
+          </p>
+        </section>
         <TeamSettings team={team} />
         <AccessControl resource="team" actions={['delete']}>
           <RemoveTeam team={team} allowDelete={teamFeatures.deleteTeam} />
